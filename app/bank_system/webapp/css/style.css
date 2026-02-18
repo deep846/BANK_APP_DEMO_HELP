@@ -1,0 +1,89 @@
+/* Enter your custom styles here */
+
+.txt0{
+    font-size: xx-large;
+}
+
+.vbox1{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.title0{
+    font-size: x-large;
+    font-family: math;
+}
+
+.hbox1{
+    background-color: antiquewhite;
+}
+
+.vbox0{
+    background-image: url('../image/backprofile.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.avt1{
+    top: 25px;
+    left: 30px;
+}
+
+#link1{
+    padding-left: 160px;
+}
+
+.avt2{
+    font-size: 12px;
+}
+
+.txt3{
+    font-size: 10px;
+}
+
+.hbox2{
+    background-image: url('https://cdn.wallpapersafari.com/36/63/aVyTFU.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   border-radius: 5%;
+   font-size: larger;
+   font-weight: bolder;
+}
+
+
+
+.vbbb{
+    background-image: url('https://cdn.wallpapersafari.com/36/63/aVyTFU.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5%;
+}
+
+
+.btn0{
+    margin-left: 10px;
+}
+
+.labeldes1{
+    font-size: xx-large; 
+    font-style: italic;
+    margin-left: 40px;
+}
+
+
+.lab2{
+    font-size: x-large;
+    margin-left: 27px;
+    font-family: math;
+}
+
+.lab3{
+    font-size: medium;
+    font-family: cursive;
+    margin-left: 83px;
+}
